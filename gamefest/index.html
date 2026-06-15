@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 대전 게임문화 페스티벌</title>
+  <link rel="icon" type="image/png" href="imgs/logo.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/experience.css">
+</head>
+<body class="home">
+  <a class="skip-link" href="#mainContent">본문으로 바로가기</a>
+  <main class="page">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="2026 대전 게임문화 페스티벌 첫 화면">
+        <img class="brand-img" src="imgs/logo.png" alt="2026 대전 게임문화 페스티벌" width="274" height="244">
+      </a>
+
+      <nav class="nav" aria-label="사이트 메뉴">
+        <div class="nav-item"><a href="index.html" class="is-active" aria-current="page">홈</a></div>
+        <div class="nav-item">
+          <a href="html/introduce.html">페스티벌 소개</a>
+          <div class="nav-submenu" aria-label="페스티벌 소개 하위 메뉴">
+            <a href="html/introduce.html">페스티벌 소개</a>
+            <a href="html/lakepark.html">갑천생태호수공원 소개</a>
+            <a href="html/directions.html">오시는 길</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="html/program.html">프로그램 안내</a></div>
+        <div class="nav-item"><a href="html/participation.html">참가 안내</a></div>
+        <div class="nav-item"><a href="html/community.html">커뮤니티</a></div>
+      </nav>
+
+      <div class="right-tools">
+        <div class="auth-actions" aria-label="회원 메뉴">
+          <a class="btn-auth btn-login" href="#">로그인</a>
+          <a class="btn-auth btn-signup" href="#">회원가입</a>
+        </div>
+        <button class="tool-btn" id="menuToggle" data-menu-open type="button" aria-label="전체 메뉴 열기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <section class="home-hero" id="mainContent" aria-label="가상 축제장 체험">
+      <!-- 게임 화면 -->
+      <div class="sim-stage" id="simStage" aria-label="탑뷰 축제 산책 시뮬레이터">
+        <canvas id="simCanvas" role="img" aria-label="가상 축제장 화면"></canvas>
+
+        <!-- 캐릭터 전환 (우측 하단) -->
+        <button class="char-toggle" id="charToggle" type="button" aria-label="꿈순이로 변경">꿈순이</button>
+
+        <!-- 모바일 방향 패드 -->
+        <div class="sim-overlay" id="simOverlay">
+          <div class="dpad" aria-label="방향 조작">
+            <button class="up"    type="button" data-move="up"    aria-label="위">▲</button>
+            <button class="left"  type="button" data-move="left"  aria-label="왼쪽">◀</button>
+            <button class="down"  type="button" data-move="down"  aria-label="아래">▼</button>
+            <button class="right" type="button" data-move="right" aria-label="오른쪽">▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 클리어 후 등장하는 로고 -->
+      <div class="hero-logo" id="heroLogo" hidden>
+        <span class="kicker">2026 Daejeon</span>
+        <h1 class="title">대전 <em>게임문화</em><br>페스티벌</h1>
+        <span class="sub">모든 존을 둘러봤습니다 — 축제가 열립니다</span>
+        <button class="btn-replay" id="simReplay" type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          다시 플레이하기
+        </button>
+      </div>
+
+      <!-- 클리어 축하 링 버스트 -->
+      <div class="fx-layer" id="fxLayer" aria-hidden="true"></div>
+
+      <span class="scroll-cue" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+      </span>
+    </section>
+
+    <!-- ── 주요 프로그램 ── -->
+    <section class="section home-section" id="programs" aria-label="주요 프로그램">
+      <img class="section-mascot" src="imgs/char-gamepad.png" alt="" aria-hidden="true">
+      <div class="home-shell">
+        <h2 class="home-h2">주요 프로그램</h2>
+        <div class="program-grid">
+          <a class="program-card" href="#">
+            <span class="program-thumb program-thumb--ai" aria-hidden="true"></span>
+            <span class="program-body">
+              <strong class="program-title">AI게임 제작 체험</strong>
+              <span class="program-desc">AI 기술을 활용해 나만의 게임을<br>직접 만들어보는 체험 프로그램</span>
+            </span>
+            <span class="program-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="program-card" href="#">
+            <span class="program-thumb program-thumb--music" aria-hidden="true"></span>
+            <span class="program-body">
+              <strong class="program-title">게임 음악 공연</strong>
+              <span class="program-desc">게임 속 명곡들을 라이브로 즐기는<br>특별한 음악 공연</span>
+            </span>
+            <span class="program-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="program-card" href="#">
+            <span class="program-thumb program-thumb--esports" aria-hidden="true"></span>
+            <span class="program-body">
+              <strong class="program-title">청소년 e스포츠 대회</strong>
+              <span class="program-desc">전국 청소년들이 함께하는 e스포츠<br>대회 이벤트</span>
+            </span>
+            <span class="program-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 페스티벌 소개 ── -->
+    <section class="section home-section intro-section" id="intro" aria-label="페스티벌 소개">
+      <img class="section-mascot" src="imgs/char-fishing.png" alt="" aria-hidden="true">
+      <div class="home-shell">
+        <h2 class="home-h2">페스티벌 소개</h2>
+        <div class="intro-grid">
+          <div class="intro-poster">
+            <img src="imgs/poster.png" alt="2026년 대전 게임문화 페스티벌 포스터" width="394" height="555">
+          </div>
+          <div class="intro-info">
+            <h3 class="intro-title">2026년 제1회<br>대전게임문화페스티벌</h3>
+            <dl class="intro-meta">
+              <div class="intro-row"><dt>주제</dt><dd>게임으로 자연을 느끼고, 일상에 즐거움을 더하다</dd></div>
+              <div class="intro-row"><dt>기간</dt><dd>2026. 8. 18.(화) ~ 8. 22.(토)</dd></div>
+              <div class="intro-row"><dt>장소</dt><dd>대전 갑천 생태 호수공원<br><span class="intro-sub">(대전광역시 유성구 탑립동 일원)</span></dd></div>
+              <div class="intro-row"><dt>주최</dt><dd>대전광역시 서구</dd></div>
+            </dl>
+            <p class="intro-desc">
+              집과 의자에 앉아 즐기던 게임을 넘어,<br>
+              도심 속 자연을 걸으며 새로운 게임 경험을 만나는 특별한 축제.<br>
+              갑천 생태호수공원의 아름다운 호수와 숲길을 배경으로<br>
+              게임, 문화, 체험, 공연이 하나의 거대한 월드처럼 펼쳐집니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── 커뮤니티 ── -->
+    <section class="section home-section community-section" id="community" aria-label="커뮤니티">
+      <img class="section-mascot" src="imgs/char-duo.png" alt="" aria-hidden="true">
+      <div class="home-shell">
+        <h2 class="home-h2">커뮤니티</h2>
+        <div class="community-tabs" role="tablist">
+          <button class="community-tab is-active" id="tab-notice" type="button" role="tab" aria-selected="true" aria-controls="communityPanel" data-tab="notice">공지사항</button>
+          <button class="community-tab" id="tab-program" type="button" role="tab" aria-selected="false" aria-controls="communityPanel" data-tab="program">프로그램 안내</button>
+          <button class="community-tab" id="tab-review" type="button" role="tab" aria-selected="false" aria-controls="communityPanel" data-tab="review">참가자 후기</button>
+          <button class="community-tab" id="tab-faq" type="button" role="tab" aria-selected="false" aria-controls="communityPanel" data-tab="faq">FAQ</button>
+        </div>
+        <div class="community-panel" id="communityPanel" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img class="footer-logo" src="imgs/logo.png" alt="2026 대전 게임문화 페스티벌" width="120" height="107">
+        <div class="footer-info">
+          <strong>2026년 제1회 대전게임문화페스티벌</strong>
+          <p>대전광역시 서구 탄방동 일원 (갑천 생태 호수공원)</p>
+          <p>대표번호 042-000-0000 &nbsp;|&nbsp; 문의시간 09:00 ~ 18:00</p>
+          <p class="footer-copy">© 2026 Daejeon Game Culture Festival. All Rights Reserved.</p>
+        </div>
+      </div>
+      <div class="footer-sns">
+        <span class="footer-sns-title">SNS 바로가기</span>
+        <div class="footer-sns-list">
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M23 12s0-3.8-.5-5.6a2.9 2.9 0 0 0-2-2C18.6 4 12 4 12 4s-6.6 0-8.5.4a2.9 2.9 0 0 0-2 2C1 8.2 1 12 1 12s0 3.8.5 5.6a2.9 2.9 0 0 0 2 2C5.4 20 12 20 12 20s6.6 0 8.5-.4a2.9 2.9 0 0 0 2-2C23 15.8 23 12 23 12ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg></a>
+          <a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 3h3l-7 8 8 10h-6.3l-5-6.3L4.7 21H1.7l7.5-8.6L1.5 3h6.4l4.5 5.9L18 3Zm-1.1 16h1.7L7.2 4.8H5.4L16.9 19Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 대전 게임문화 페스티벌</span>
+      <span>본 페이지는 조별과제 시연용 데모입니다.</span>
+    </div>
+  </footer>
+
+  <div class="drawer" id="drawer">
+    <div class="drawer-panel">
+      <button class="close" data-menu-close type="button" aria-label="메뉴 닫기">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <a href="index.html">홈</a>
+      <a href="html/introduce.html">페스티벌 소개</a>
+      <a href="html/lakepark.html">갑천생태호수공원 소개</a>
+      <a href="html/directions.html">오시는 길</a>
+      <a href="html/program.html">프로그램 안내</a>
+      <a href="html/participation.html">참가 안내</a>
+      <a href="html/community.html">커뮤니티</a>
+      <div class="drawer-auth">
+        <a class="btn-auth btn-login" href="#">로그인</a>
+        <a class="btn-auth btn-signup" href="#">회원가입</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/map-grid-data.js?v=20260613"></script>
+  <script src="js/experience.js?v=20260613"></script>
+  <script>
+    /* 클리어 축하 — 링 버스트 (experience.js가 window.heroCelebrate() 호출) */
+    (function () {
+      const layer = document.getElementById("fxLayer");
+      if (!layer) return;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      function ring() {
+        const r = document.createElement("div");
+        r.className = "ring";
+        r.style.left = (Math.random() * 80 + 10) + "%";
+        r.style.top = (Math.random() * 70 + 12) + "%";
+        layer.appendChild(r);
+        setTimeout(() => r.remove(), 1200);
+      }
+      window.heroCelebrate = function () {
+        if (reduce) return;
+        let n = 0;
+        const id = setInterval(() => { ring(); if (++n > 12) clearInterval(id); }, 180);
+      };
+    })();
+
+    /* 커뮤니티 탭 — 클릭 시 전환, 게시글 없으면 안내 문구 (현재 전 탭 비어 있음) */
+    (function () {
+      const posts = { notice: [], program: [], review: [], faq: [] };
+      const tabs = document.querySelectorAll(".community-tab");
+      const panel = document.getElementById("communityPanel");
+      if (!tabs.length || !panel) return;
+
+      function render(key) {
+        const list = posts[key] || [];
+        if (!list.length) {
+          panel.innerHTML = '<div class="community-empty">게시글이 없습니다</div>';
+          return;
+        }
+        panel.innerHTML = '<ul class="community-list">' + list.map(function (p) {
+          return '<li><a href="#"><span class="community-dot" aria-hidden="true"></span>' +
+            '<span class="community-text">' + p.title + '</span>' +
+            '<time>' + p.date + '</time></a></li>';
+        }).join("") + "</ul>";
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) {
+            t.classList.remove("is-active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("is-active");
+          tab.setAttribute("aria-selected", "true");
+          panel.setAttribute("aria-labelledby", tab.id);
+          render(tab.dataset.tab);
+        });
+      });
+
+      const active = document.querySelector(".community-tab.is-active") || tabs[0];
+      panel.setAttribute("aria-labelledby", active.id);
+      render(active.dataset.tab);
+    })();
+  </script>
+</body>
+</html>

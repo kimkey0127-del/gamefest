@@ -1,0 +1,409 @@
+/* ============================================================
+   하위 페이지 공통 스타일
+   html 폴더의 탭별 페이지가 메인과 같은 헤더/푸터를 유지하도록 본문만 꾸밉니다.
+   ============================================================ */
+
+.site-view[hidden] {
+  display: none !important;
+}
+
+.festival-intro-view {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  min-height: calc(100vh - 120px);
+  padding: clamp(28px, 3.4vh, 37px) clamp(16px, 3vw, 52px) clamp(36px, 5vh, 64px);
+  background:
+    linear-gradient(180deg, rgba(191,226,255,.18) 0 0),
+    url("../imgs/introduce-bg.png") center bottom / cover no-repeat;
+}
+
+.festival-intro {
+  position: relative;
+  z-index: 2;
+  width: min(1296px, calc(100vw - 18vw));
+  margin: 0 auto;
+}
+
+.intro-card {
+  display: grid;
+  grid-template-columns: minmax(360px, 570px) minmax(420px, 1fr);
+  column-gap: clamp(44px, 3.7vw, 54px);
+  row-gap: clamp(24px, 3vh, 34px);
+  align-items: start;
+  min-height: clamp(720px, 77vh, 850px);
+  padding: clamp(36px, 3.75vw, 40px) clamp(34px, 2.5vw, 40px);
+  border: 1px solid rgba(116, 157, 208, .28);
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 18px 54px rgba(62, 113, 171, .18);
+}
+
+.breadcrumb--card {
+  grid-column: 1 / -1;
+  width: auto;
+  margin: 0;
+  padding: 0 0 14px;
+  background: transparent;
+  border-bottom: 1px solid rgba(74, 127, 208, .18);
+  color: rgba(47, 75, 115, .76);
+}
+
+.breadcrumb--card ol {
+  width: auto;
+  margin: 0;
+}
+
+.intro-poster-panel {
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0c5a94;
+}
+
+.intro-poster-panel img {
+  width: 100%;
+  aspect-ratio: 570 / 750;
+  height: auto;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.intro-copy {
+  padding-top: 10px;
+  color: #101a3d;
+}
+
+.intro-copy h1 {
+  font-size: clamp(38px, 3.45vw, 54px);
+  line-height: 1.34;
+  font-weight: 950;
+  letter-spacing: -.035em;
+  color: #101a3d;
+  word-break: keep-all;
+}
+
+.title-line {
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: clamp(28px, 3.1vh, 38px) 0 clamp(28px, 3vh, 38px);
+  border-radius: 999px;
+  background: #2f7bd7;
+}
+
+.festival-meta {
+  display: grid;
+  gap: clamp(22px, 2.35vh, 30px);
+  margin: 0;
+}
+
+.festival-meta div {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 8px;
+  align-items: start;
+}
+
+.festival-meta dt {
+  color: #0f1839;
+  font-size: clamp(15px, 1.2vw, 18px);
+  font-weight: 950;
+  line-height: 1.65;
+}
+
+.festival-meta dd {
+  margin: 0;
+  color: #25304e;
+  font-size: clamp(15px, 1.18vw, 18px);
+  font-weight: 650;
+  line-height: 1.7;
+  word-break: keep-all;
+}
+
+.festival-meta dd span {
+  color: #3b4661;
+  font-size: .94em;
+}
+
+.intro-description {
+  margin-top: clamp(52px, 6.4vh, 72px);
+  color: #27314d;
+  font-size: clamp(15px, 1.13vw, 18px);
+  font-weight: 650;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+/* ── 갑천생태호수공원 소개 — 좌측 갤러리 + 우측 소개글 ── */
+.breadcrumb-home {
+  margin-right: 2px;
+  vertical-align: -2px;
+}
+
+.lakepark-card {
+  grid-template-columns: minmax(360px, 600px) minmax(420px, 1fr);
+  align-items: stretch;
+}
+
+.lakepark-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.3vw, 18px);
+}
+
+.lakepark-hero {
+  flex: 1 1 auto;
+  min-height: 360px;
+  width: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0c5a94;
+}
+
+.lakepark-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lakepark-thumbs {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(10px, 0.9vw, 14px);
+}
+
+.lakepark-thumbs img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #dfeaf6;
+}
+
+.lakepark-copy {
+  padding-top: 6px;
+  color: #101a3d;
+}
+
+.lakepark-copy h1 {
+  margin: 0 0 clamp(24px, 2.8vh, 34px);
+  font-size: clamp(34px, 3.1vw, 50px);
+  line-height: 1.24;
+  font-weight: 950;
+  letter-spacing: -.035em;
+  color: #101a3d;
+  word-break: keep-all;
+}
+
+.lakepark-copy p {
+  margin: 0 0 clamp(18px, 2vh, 24px);
+  color: #27314d;
+  font-size: clamp(14px, 1.02vw, 16px);
+  font-weight: 600;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+.lakepark-copy p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 1180px) {
+  .lakepark-card {
+    grid-template-columns: minmax(300px, .95fr) 1fr;
+  }
+
+  .lakepark-copy h1 {
+    font-size: clamp(30px, 4vw, 40px);
+  }
+}
+
+@media (max-width: 980px) {
+  .lakepark-card {
+    grid-template-columns: 1fr;
+  }
+
+  .lakepark-gallery {
+    max-width: 600px;
+    justify-self: center;
+    width: 100%;
+  }
+}
+
+@media (max-width: 560px) {
+  .lakepark-thumbs {
+    gap: 8px;
+  }
+
+  .lakepark-copy h1 {
+    font-size: 28px;
+  }
+
+  .lakepark-copy p {
+    font-size: 14px;
+  }
+}
+
+/* 준비 중인 하위 탭 페이지 안내 영역입니다. */
+.subpage-view {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  min-height: calc(100vh - 120px);
+  padding: clamp(84px, 11vh, 140px) clamp(18px, 4vw, 56px);
+  background:
+    linear-gradient(180deg, rgba(191, 226, 255, .22), rgba(255, 255, 255, .76)),
+    url("../imgs/introduce-bg.png") center bottom / cover no-repeat;
+}
+
+.subpage-shell {
+  width: min(980px, calc(100vw - 36px));
+  margin: 0 auto;
+  padding: clamp(42px, 6vw, 70px);
+  border: 1px solid rgba(116, 157, 208, .28);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, .94);
+  box-shadow: 0 18px 54px rgba(62, 113, 171, .18);
+  text-align: center;
+}
+
+.subpage-kicker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #e8f2ff;
+  color: #2566c7;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.subpage-shell h1 {
+  margin-top: 18px;
+  color: #101a3d;
+  font-size: clamp(34px, 5vw, 56px);
+  line-height: 1.16;
+  font-weight: 950;
+  letter-spacing: -.03em;
+  word-break: keep-all;
+}
+
+.subpage-shell p {
+  margin: 20px auto 0;
+  max-width: 560px;
+  color: #34415f;
+  font-size: clamp(16px, 2vw, 19px);
+  font-weight: 650;
+  line-height: 1.72;
+  word-break: keep-all;
+}
+
+.subpage-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.subpage-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: #246bd7;
+  color: #fff;
+  font-weight: 900;
+  box-shadow: 0 10px 24px rgba(36, 107, 215, .22);
+}
+
+.subpage-link--light {
+  background: #fff;
+  color: #246bd7;
+  border: 1px solid rgba(36, 107, 215, .24);
+  box-shadow: 0 10px 24px rgba(36, 107, 215, .12);
+}
+
+@media (max-width: 1180px) {
+  .festival-intro {
+    width: min(920px, calc(100vw - 48px));
+  }
+
+  .intro-card {
+    grid-template-columns: minmax(300px, .9fr) 1fr;
+    gap: 36px;
+    min-height: 0;
+    padding: 34px;
+  }
+
+  .intro-copy h1 {
+    font-size: clamp(32px, 4vw, 42px);
+  }
+}
+
+@media (max-width: 980px) {
+  .festival-intro {
+    width: min(680px, calc(100vw - 32px));
+  }
+
+  .intro-card {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: clamp(22px, 5vw, 34px);
+  }
+
+  .intro-poster-panel {
+    max-width: 520px;
+    justify-self: center;
+  }
+
+  .intro-copy {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .festival-intro {
+    width: calc(100vw - 24px);
+  }
+
+  .intro-card {
+    border-radius: 14px;
+    padding: 18px;
+  }
+
+  .intro-copy h1 {
+    font-size: 30px;
+    line-height: 1.28;
+  }
+
+  .festival-meta {
+    gap: 18px;
+  }
+
+  .festival-meta div {
+    grid-template-columns: 54px 1fr;
+  }
+
+  .festival-meta dt,
+  .festival-meta dd,
+  .intro-description {
+    font-size: 14px;
+  }
+
+  .intro-description {
+    margin-top: 34px;
+  }
+
+  .subpage-shell {
+    padding: 34px 20px;
+    border-radius: 14px;
+  }
+}
